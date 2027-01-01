@@ -67,6 +67,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Catering.css" />
     <Content Include="CateringOrder.aspx" />
     <Content Include="Global.asax" />
     <Content Include="Web.config" />
