@@ -1,4 +1,4 @@
-﻿ <%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Dashboard.aspx.cs" Inherits="CateringSystem.Dashboard" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Dashboard.aspx.cs" Inherits="CateringSystem.Dashboard" %>
 
 <!DOCTYPE html>
 
@@ -10,20 +10,38 @@
 <body>
     <form id="form1" runat="server">
 
-        <div class="left-bar">
-            <div class="logo">
-                <h2>HARMONI</h2>
-                <h3>CATERING</h3>
-                <p>Management System</p>
+        <div class="sidebar">
+
+            <div class="brand">
+                <h3>HARMONI</h3>
+                <small>CATERING</small>
+                <div>Management System</div>
             </div>
 
-            <nav>
-                <a href="Dashboard.aspx" class="active">Dashboard</a>
-                <a href="MenuPackage.aspx">Menu Package</a>
-                <a href="CateringOrder.aspx">Catering Order</a>
-                <a href="MealRequirement.aspx">Meal Requirement</a>
-                <a href="CateringService.aspx">Catering</a>
+            <nav class="nav flex-column">
+
+                <a href="Dashboard.aspx" class="nav-link">🏠 Dashboard
+        </a>
+
+                <a href="MenuPackage.aspx" class="nav-link active">▣ Menu Package
+        </a>
+
+                <a href="CateringOrder.aspx" class="nav-link">▤ Catering Order
+        </a>
+
+                <a href="MealRequirement.aspx" class="nav-link">♧ Meal Requirement
+        </a>
+
+                <a href="CateringService.aspx" class="nav-link">♙ Catering Service
+        </a>
+
             </nav>
+
+            <hr style="border-color: #B18A55;" />
+
+            <!-- Logout -->
+            <a href="Login.aspx" class="nav-link">↪️ Logout
+    </a>
         </div>
         <div class="main">
             <div class="top-bar">
@@ -32,7 +50,9 @@
             </div>
 
             <div class="welcome">
-                <h1>Welcome Back, <br />Catering Team</h1>
+                <h1>Welcome Back,
+                    <br />
+                    Catering Team</h1>
                 <p>Manage your catering operations efficiently.</p>
             </div>
             <h2>Quick Overview</h2>
